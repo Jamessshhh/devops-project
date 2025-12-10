@@ -34,15 +34,6 @@ A complete, production-grade DevOps platform built from scratch. This project de
 
 ---
 
-## 📸 Screenshots
-
-### 1. GitOps Delivery (ArgoCD)
-*(Automated syncing of application state)*
-![ArgoCD Dashboard](./path-to-your-argocd-screenshot.png)
-### 2. Live Cluster Monitoring (Grafana)
-*(Real-time CPU & Memory metrics)*
-![Grafana Dashboard](./path-to-your-grafana-screenshot.png)
----
 
 ## 🚀 Quick Start
 
