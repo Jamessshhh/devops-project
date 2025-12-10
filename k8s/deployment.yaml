@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: python-app
+spec:
+  replicas: 2  # Run 2 copies of the app (High Availability!)
+  selector:
+    matchLabels:
+      app: python-app
+  template:
+    metadata:
+      labels:
+        app: python-app
+    spec:
+      containers:
+      - name: python-app
+        image: ritesh008/devops-project:latest  # Pulling from YOUR DockerHub
+        ports:
+        - containerPort: 5001
+        imagePullPolicy: Always
